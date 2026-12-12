@@ -1,121 +1,121 @@
-2026-12-11 14:11:18,496 [INFO] --- Processing PosTV ---
-2026-12-11 14:11:18,496 [INFO] [PRIMARY] Loading https://tv.mar.tv/postv for PosTV...
-2026-12-11 14:11:19,180 [WARNING] [PRIMARY] PosTV: Player not visible on page.
-2026-12-11 14:11:34,176 [ERROR] [PRIMARY] PosTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:11:34,265 [INFO] [PRIMARY] PosTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_PosTV_primary.png
-2026-12-11 14:11:34,266 [INFO] [FALLBACK] Primary failed. Attempting backup for PosTV...
-2026-12-11 14:11:34,266 [INFO] [BACKUP] Loading https://www.televizia.org/postv/ for PosTV...
-2026-12-11 14:11:34,334 [ERROR] [BACKUP] PosTV: Unexpected error - Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.televizia.org/postv/
+2026-12-12 07:27:52,841 [INFO] --- Processing PosTV ---
+2026-12-12 07:27:52,841 [INFO] [PRIMARY] Loading https://tv.mar.tv/postv for PosTV...
+2026-12-12 07:27:53,438 [WARNING] [PRIMARY] PosTV: Player not visible on page.
+2026-12-12 07:28:08,427 [ERROR] [PRIMARY] PosTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:28:08,465 [INFO] [PRIMARY] PosTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_PosTV_primary.png
+2026-12-12 07:28:08,466 [INFO] [FALLBACK] Primary failed. Attempting backup for PosTV...
+2026-12-12 07:28:08,466 [INFO] [BACKUP] Loading https://www.televizia.org/postv/ for PosTV...
+2026-12-12 07:28:08,663 [ERROR] [BACKUP] PosTV: Unexpected error - Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.televizia.org/postv/
 Call log:
   - navigating to "https://www.televizia.org/postv/", waiting until "domcontentloaded"
 
-2026-12-11 14:11:34,417 [INFO] [BACKUP] PosTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_PosTV_backup.png
-2026-12-11 14:11:34,417 [ERROR] [FATAL] Both primary and backup sources failed for PosTV.
-2026-12-11 14:11:34,417 [INFO] --- Processing AdjaraTV ---
-2026-12-11 14:11:34,417 [INFO] [PRIMARY] Loading https://tv.mar.tv/adjaratv for AdjaraTV...
-2026-12-11 14:11:34,710 [WARNING] [PRIMARY] AdjaraTV: Player not visible on page.
-2026-12-11 14:11:49,675 [ERROR] [PRIMARY] AdjaraTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:11:49,740 [INFO] [PRIMARY] AdjaraTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_AdjaraTV_primary.png
-2026-12-11 14:11:49,740 [INFO] [FALLBACK] Primary failed. Attempting backup for AdjaraTV...
-2026-12-11 14:11:49,740 [INFO] [BACKUP] AdjaraTV: Direct link detected, skipping browser extraction.
-2026-12-11 14:11:49,740 [INFO] --- Processing Axali Formula ---
-2026-12-11 14:11:49,740 [INFO] [PRIMARY] Loading https://tv.mar.tv/formulatv for Axali Formula...
-2026-12-11 14:11:50,006 [WARNING] [PRIMARY] Axali Formula: Player not visible on page.
-2026-12-11 14:12:04,998 [ERROR] [PRIMARY] Axali Formula: Timeout error. Stream failed to initialize.
-2026-12-11 14:12:05,018 [INFO] [PRIMARY] Axali Formula: Saved debug screenshot to logs_updater/logsnewstyle/debug_Axali_Formula_primary.png
-2026-12-11 14:12:05,018 [INFO] [FALLBACK] Primary failed. Attempting backup for Axali Formula...
-2026-12-11 14:12:05,018 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/formulatv for Axali Formula...
-2026-12-11 14:12:05,556 [WARNING] [BACKUP] Axali Formula: Player not visible on page.
-2026-12-11 14:12:20,554 [ERROR] [BACKUP] Axali Formula: Timeout error. Stream failed to initialize.
-2026-12-11 14:12:20,570 [INFO] [BACKUP] Axali Formula: Saved debug screenshot to logs_updater/logsnewstyle/debug_Axali_Formula_backup.png
-2026-12-11 14:12:20,570 [ERROR] [FATAL] Both primary and backup sources failed for Axali Formula.
-2026-12-11 14:12:20,570 [INFO] --- Processing RugbyTV ---
-2026-12-11 14:12:20,570 [INFO] [PRIMARY] Loading https://tv.mar.tv/rugbytv for RugbyTV...
-2026-12-11 14:12:20,898 [WARNING] [PRIMARY] RugbyTV: Player not visible on page.
-2026-12-11 14:12:35,858 [ERROR] [PRIMARY] RugbyTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:12:35,875 [INFO] [PRIMARY] RugbyTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_RugbyTV_primary.png
-2026-12-11 14:12:35,875 [INFO] [FALLBACK] Primary failed. Attempting backup for RugbyTV...
-2026-12-11 14:12:35,875 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/rugbytv for RugbyTV...
-2026-12-11 14:12:36,276 [WARNING] [BACKUP] RugbyTV: Player not visible on page.
-2026-12-11 14:12:51,275 [ERROR] [BACKUP] RugbyTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:12:51,291 [INFO] [BACKUP] RugbyTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_RugbyTV_backup.png
-2026-12-11 14:12:51,291 [ERROR] [FATAL] Both primary and backup sources failed for RugbyTV.
-2026-12-11 14:12:51,291 [INFO] --- Processing ObieqtiviTV ---
-2026-12-11 14:12:51,291 [INFO] [PRIMARY] Loading https://tv.mar.tv/obieqtivitv for ObieqtiviTV...
-2026-12-11 14:12:51,575 [WARNING] [PRIMARY] ObieqtiviTV: Player not visible on page.
-2026-12-11 14:13:06,530 [ERROR] [PRIMARY] ObieqtiviTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:13:06,549 [INFO] [PRIMARY] ObieqtiviTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_ObieqtiviTV_primary.png
-2026-12-11 14:13:06,549 [INFO] [FALLBACK] Primary failed. Attempting backup for ObieqtiviTV...
-2026-12-11 14:13:06,549 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/obieqtivitv for ObieqtiviTV...
-2026-12-11 14:13:06,967 [WARNING] [BACKUP] ObieqtiviTV: Player not visible on page.
-2026-12-11 14:13:21,966 [ERROR] [BACKUP] ObieqtiviTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:13:21,982 [INFO] [BACKUP] ObieqtiviTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_ObieqtiviTV_backup.png
-2026-12-11 14:13:21,982 [ERROR] [FATAL] Both primary and backup sources failed for ObieqtiviTV.
-2026-12-11 14:13:21,982 [INFO] --- Processing Palitranews ---
-2026-12-11 14:13:21,982 [INFO] [PRIMARY] Loading https://tv.mar.tv/palitranewstv for Palitranews...
-2026-12-11 14:13:22,255 [WARNING] [PRIMARY] Palitranews: Player not visible on page.
-2026-12-11 14:13:37,219 [ERROR] [PRIMARY] Palitranews: Timeout error. Stream failed to initialize.
-2026-12-11 14:13:37,236 [INFO] [PRIMARY] Palitranews: Saved debug screenshot to logs_updater/logsnewstyle/debug_Palitranews_primary.png
-2026-12-11 14:13:37,236 [INFO] [FALLBACK] Primary failed. Attempting backup for Palitranews...
-2026-12-11 14:13:37,236 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/palitranewstv for Palitranews...
-2026-12-11 14:13:37,648 [WARNING] [BACKUP] Palitranews: Player not visible on page.
-2026-12-11 14:13:52,648 [ERROR] [BACKUP] Palitranews: Timeout error. Stream failed to initialize.
-2026-12-11 14:13:52,664 [INFO] [BACKUP] Palitranews: Saved debug screenshot to logs_updater/logsnewstyle/debug_Palitranews_backup.png
-2026-12-11 14:13:52,664 [ERROR] [FATAL] Both primary and backup sources failed for Palitranews.
-2026-12-11 14:13:52,664 [INFO] --- Processing GDS ---
-2026-12-11 14:13:52,664 [INFO] [PRIMARY] Loading https://tv.mar.tv/gds for GDS...
-2026-12-11 14:13:52,929 [WARNING] [PRIMARY] GDS: Player not visible on page.
-2026-12-11 14:14:07,903 [ERROR] [PRIMARY] GDS: Timeout error. Stream failed to initialize.
-2026-12-11 14:14:07,920 [INFO] [PRIMARY] GDS: Saved debug screenshot to logs_updater/logsnewstyle/debug_GDS_primary.png
-2026-12-11 14:14:07,920 [INFO] [FALLBACK] Primary failed. Attempting backup for GDS...
-2026-12-11 14:14:07,920 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/gds for GDS...
-2026-12-11 14:14:08,314 [WARNING] [BACKUP] GDS: Player not visible on page.
-2026-12-11 14:14:23,303 [ERROR] [BACKUP] GDS: Timeout error. Stream failed to initialize.
-2026-12-11 14:14:23,320 [INFO] [BACKUP] GDS: Saved debug screenshot to logs_updater/logsnewstyle/debug_GDS_backup.png
-2026-12-11 14:14:23,320 [ERROR] [FATAL] Both primary and backup sources failed for GDS.
-2026-12-11 14:14:23,320 [INFO] --- Processing BBB ---
-2026-12-11 14:14:23,320 [INFO] [PRIMARY] Loading https://tv.mar.tv/bastibubutv for BBB...
-2026-12-11 14:14:23,588 [WARNING] [PRIMARY] BBB: Player not visible on page.
-2026-12-11 14:14:38,562 [ERROR] [PRIMARY] BBB: Timeout error. Stream failed to initialize.
-2026-12-11 14:14:38,578 [INFO] [PRIMARY] BBB: Saved debug screenshot to logs_updater/logsnewstyle/debug_BBB_primary.png
-2026-12-11 14:14:38,579 [INFO] [FALLBACK] Primary failed. Attempting backup for BBB...
-2026-12-11 14:14:38,579 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/bastibubutv for BBB...
-2026-12-11 14:14:38,995 [WARNING] [BACKUP] BBB: Player not visible on page.
-2026-12-11 14:14:53,996 [ERROR] [BACKUP] BBB: Timeout error. Stream failed to initialize.
-2026-12-11 14:14:54,012 [INFO] [BACKUP] BBB: Saved debug screenshot to logs_updater/logsnewstyle/debug_BBB_backup.png
-2026-12-11 14:14:54,012 [ERROR] [FATAL] Both primary and backup sources failed for BBB.
-2026-12-11 14:14:54,012 [INFO] --- Processing Enkibenki ---
-2026-12-11 14:14:54,012 [INFO] [PRIMARY] Loading https://tv.mar.tv/enkibenkitv for Enkibenki...
-2026-12-11 14:14:54,298 [WARNING] [PRIMARY] Enkibenki: Player not visible on page.
-2026-12-11 14:15:09,276 [ERROR] [PRIMARY] Enkibenki: Timeout error. Stream failed to initialize.
-2026-12-11 14:15:09,294 [INFO] [PRIMARY] Enkibenki: Saved debug screenshot to logs_updater/logsnewstyle/debug_Enkibenki_primary.png
-2026-12-11 14:15:09,294 [INFO] [FALLBACK] Primary failed. Attempting backup for Enkibenki...
-2026-12-11 14:15:09,294 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/enkibenkitv for Enkibenki...
-2026-12-11 14:15:09,908 [WARNING] [BACKUP] Enkibenki: Player not visible on page.
-2026-12-11 14:15:24,911 [ERROR] [BACKUP] Enkibenki: Timeout error. Stream failed to initialize.
-2026-12-11 14:15:24,927 [INFO] [BACKUP] Enkibenki: Saved debug screenshot to logs_updater/logsnewstyle/debug_Enkibenki_backup.png
-2026-12-11 14:15:24,927 [ERROR] [FATAL] Both primary and backup sources failed for Enkibenki.
-2026-12-11 14:15:24,927 [INFO] --- Processing KvemoKartli TV ---
-2026-12-11 14:15:24,927 [INFO] [PRIMARY] Loading https://tv.mar.tv/kvemokartlitv for KvemoKartli TV...
-2026-12-11 14:15:25,217 [WARNING] [PRIMARY] KvemoKartli TV: Player not visible on page.
-2026-12-11 14:15:40,194 [ERROR] [PRIMARY] KvemoKartli TV: Timeout error. Stream failed to initialize.
-2026-12-11 14:15:40,210 [INFO] [PRIMARY] KvemoKartli TV: Saved debug screenshot to logs_updater/logsnewstyle/debug_KvemoKartli_TV_primary.png
-2026-12-11 14:15:40,210 [INFO] [FALLBACK] Primary failed. Attempting backup for KvemoKartli TV...
-2026-12-11 14:15:40,210 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/kvemokartlitv for KvemoKartli TV...
-2026-12-11 14:15:40,605 [WARNING] [BACKUP] KvemoKartli TV: Player not visible on page.
-2026-12-11 14:15:55,605 [ERROR] [BACKUP] KvemoKartli TV: Timeout error. Stream failed to initialize.
-2026-12-11 14:15:55,626 [INFO] [BACKUP] KvemoKartli TV: Saved debug screenshot to logs_updater/logsnewstyle/debug_KvemoKartli_TV_backup.png
-2026-12-11 14:15:55,626 [ERROR] [FATAL] Both primary and backup sources failed for KvemoKartli TV.
-2026-12-11 14:15:55,626 [INFO] --- Processing MaraoTV ---
-2026-12-11 14:15:55,626 [INFO] [PRIMARY] Loading https://tv.mar.tv/maraotv for MaraoTV...
-2026-12-11 14:15:55,879 [WARNING] [PRIMARY] MaraoTV: Player not visible on page.
-2026-12-11 14:16:10,856 [ERROR] [PRIMARY] MaraoTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:16:10,874 [INFO] [PRIMARY] MaraoTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_MaraoTV_primary.png
-2026-12-11 14:16:10,874 [INFO] [FALLBACK] Primary failed. Attempting backup for MaraoTV...
-2026-12-11 14:16:10,874 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/maraotv for MaraoTV...
-2026-12-11 14:16:11,352 [WARNING] [BACKUP] MaraoTV: Player not visible on page.
-2026-12-11 14:16:26,355 [ERROR] [BACKUP] MaraoTV: Timeout error. Stream failed to initialize.
-2026-12-11 14:16:26,373 [INFO] [BACKUP] MaraoTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_MaraoTV_backup.png
-2026-12-11 14:16:26,373 [ERROR] [FATAL] Both primary and backup sources failed for MaraoTV.
-2026-12-11 14:16:26,403 [INFO] Writing 1 working channels to playlist.m3u...
-2026-12-11 14:16:26,403 [INFO] Playlist update complete.
+2026-12-12 07:28:08,722 [INFO] [BACKUP] PosTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_PosTV_backup.png
+2026-12-12 07:28:08,723 [ERROR] [FATAL] Both primary and backup sources failed for PosTV.
+2026-12-12 07:28:08,723 [INFO] --- Processing AdjaraTV ---
+2026-12-12 07:28:08,723 [INFO] [PRIMARY] Loading https://tv.mar.tv/adjaratv for AdjaraTV...
+2026-12-12 07:28:09,032 [WARNING] [PRIMARY] AdjaraTV: Player not visible on page.
+2026-12-12 07:28:23,965 [ERROR] [PRIMARY] AdjaraTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:28:23,993 [INFO] [PRIMARY] AdjaraTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_AdjaraTV_primary.png
+2026-12-12 07:28:23,993 [INFO] [FALLBACK] Primary failed. Attempting backup for AdjaraTV...
+2026-12-12 07:28:23,993 [INFO] [BACKUP] AdjaraTV: Direct link detected, skipping browser extraction.
+2026-12-12 07:28:23,993 [INFO] --- Processing Axali Formula ---
+2026-12-12 07:28:23,994 [INFO] [PRIMARY] Loading https://tv.mar.tv/formulatv for Axali Formula...
+2026-12-12 07:28:24,248 [WARNING] [PRIMARY] Axali Formula: Player not visible on page.
+2026-12-12 07:28:39,230 [ERROR] [PRIMARY] Axali Formula: Timeout error. Stream failed to initialize.
+2026-12-12 07:28:39,257 [INFO] [PRIMARY] Axali Formula: Saved debug screenshot to logs_updater/logsnewstyle/debug_Axali_Formula_primary.png
+2026-12-12 07:28:39,257 [INFO] [FALLBACK] Primary failed. Attempting backup for Axali Formula...
+2026-12-12 07:28:39,257 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/formulatv for Axali Formula...
+2026-12-12 07:28:39,797 [WARNING] [BACKUP] Axali Formula: Player not visible on page.
+2026-12-12 07:28:54,792 [ERROR] [BACKUP] Axali Formula: Timeout error. Stream failed to initialize.
+2026-12-12 07:28:54,819 [INFO] [BACKUP] Axali Formula: Saved debug screenshot to logs_updater/logsnewstyle/debug_Axali_Formula_backup.png
+2026-12-12 07:28:54,819 [ERROR] [FATAL] Both primary and backup sources failed for Axali Formula.
+2026-12-12 07:28:54,819 [INFO] --- Processing RugbyTV ---
+2026-12-12 07:28:54,819 [INFO] [PRIMARY] Loading https://tv.mar.tv/rugbytv for RugbyTV...
+2026-12-12 07:28:55,103 [WARNING] [PRIMARY] RugbyTV: Player not visible on page.
+2026-12-12 07:29:10,039 [ERROR] [PRIMARY] RugbyTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:29:10,068 [INFO] [PRIMARY] RugbyTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_RugbyTV_primary.png
+2026-12-12 07:29:10,068 [INFO] [FALLBACK] Primary failed. Attempting backup for RugbyTV...
+2026-12-12 07:29:10,068 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/rugbytv for RugbyTV...
+2026-12-12 07:29:10,379 [WARNING] [BACKUP] RugbyTV: Player not visible on page.
+2026-12-12 07:29:25,373 [ERROR] [BACKUP] RugbyTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:29:25,401 [INFO] [BACKUP] RugbyTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_RugbyTV_backup.png
+2026-12-12 07:29:25,401 [ERROR] [FATAL] Both primary and backup sources failed for RugbyTV.
+2026-12-12 07:29:25,401 [INFO] --- Processing ObieqtiviTV ---
+2026-12-12 07:29:25,401 [INFO] [PRIMARY] Loading https://tv.mar.tv/obieqtivitv for ObieqtiviTV...
+2026-12-12 07:29:25,700 [WARNING] [PRIMARY] ObieqtiviTV: Player not visible on page.
+2026-12-12 07:29:40,627 [ERROR] [PRIMARY] ObieqtiviTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:29:40,655 [INFO] [PRIMARY] ObieqtiviTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_ObieqtiviTV_primary.png
+2026-12-12 07:29:40,655 [INFO] [FALLBACK] Primary failed. Attempting backup for ObieqtiviTV...
+2026-12-12 07:29:40,655 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/obieqtivitv for ObieqtiviTV...
+2026-12-12 07:29:40,966 [WARNING] [BACKUP] ObieqtiviTV: Player not visible on page.
+2026-12-12 07:29:55,959 [ERROR] [BACKUP] ObieqtiviTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:29:55,986 [INFO] [BACKUP] ObieqtiviTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_ObieqtiviTV_backup.png
+2026-12-12 07:29:55,986 [ERROR] [FATAL] Both primary and backup sources failed for ObieqtiviTV.
+2026-12-12 07:29:55,986 [INFO] --- Processing Palitranews ---
+2026-12-12 07:29:55,986 [INFO] [PRIMARY] Loading https://tv.mar.tv/palitranewstv for Palitranews...
+2026-12-12 07:29:56,310 [WARNING] [PRIMARY] Palitranews: Player not visible on page.
+2026-12-12 07:30:11,232 [ERROR] [PRIMARY] Palitranews: Timeout error. Stream failed to initialize.
+2026-12-12 07:30:11,259 [INFO] [PRIMARY] Palitranews: Saved debug screenshot to logs_updater/logsnewstyle/debug_Palitranews_primary.png
+2026-12-12 07:30:11,259 [INFO] [FALLBACK] Primary failed. Attempting backup for Palitranews...
+2026-12-12 07:30:11,259 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/palitranewstv for Palitranews...
+2026-12-12 07:30:11,578 [WARNING] [BACKUP] Palitranews: Player not visible on page.
+2026-12-12 07:30:26,573 [ERROR] [BACKUP] Palitranews: Timeout error. Stream failed to initialize.
+2026-12-12 07:30:26,599 [INFO] [BACKUP] Palitranews: Saved debug screenshot to logs_updater/logsnewstyle/debug_Palitranews_backup.png
+2026-12-12 07:30:26,599 [ERROR] [FATAL] Both primary and backup sources failed for Palitranews.
+2026-12-12 07:30:26,599 [INFO] --- Processing GDS ---
+2026-12-12 07:30:26,599 [INFO] [PRIMARY] Loading https://tv.mar.tv/gds for GDS...
+2026-12-12 07:30:26,877 [WARNING] [PRIMARY] GDS: Player not visible on page.
+2026-12-12 07:30:41,840 [ERROR] [PRIMARY] GDS: Timeout error. Stream failed to initialize.
+2026-12-12 07:30:41,868 [INFO] [PRIMARY] GDS: Saved debug screenshot to logs_updater/logsnewstyle/debug_GDS_primary.png
+2026-12-12 07:30:41,868 [INFO] [FALLBACK] Primary failed. Attempting backup for GDS...
+2026-12-12 07:30:41,868 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/gds for GDS...
+2026-12-12 07:30:42,176 [WARNING] [BACKUP] GDS: Player not visible on page.
+2026-12-12 07:30:57,173 [ERROR] [BACKUP] GDS: Timeout error. Stream failed to initialize.
+2026-12-12 07:30:57,199 [INFO] [BACKUP] GDS: Saved debug screenshot to logs_updater/logsnewstyle/debug_GDS_backup.png
+2026-12-12 07:30:57,199 [ERROR] [FATAL] Both primary and backup sources failed for GDS.
+2026-12-12 07:30:57,199 [INFO] --- Processing BBB ---
+2026-12-12 07:30:57,199 [INFO] [PRIMARY] Loading https://tv.mar.tv/bastibubutv for BBB...
+2026-12-12 07:30:57,452 [WARNING] [PRIMARY] BBB: Player not visible on page.
+2026-12-12 07:31:12,416 [ERROR] [PRIMARY] BBB: Timeout error. Stream failed to initialize.
+2026-12-12 07:31:12,446 [INFO] [PRIMARY] BBB: Saved debug screenshot to logs_updater/logsnewstyle/debug_BBB_primary.png
+2026-12-12 07:31:12,446 [INFO] [FALLBACK] Primary failed. Attempting backup for BBB...
+2026-12-12 07:31:12,446 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/bastibubutv for BBB...
+2026-12-12 07:31:12,759 [WARNING] [BACKUP] BBB: Player not visible on page.
+2026-12-12 07:31:27,753 [ERROR] [BACKUP] BBB: Timeout error. Stream failed to initialize.
+2026-12-12 07:31:27,779 [INFO] [BACKUP] BBB: Saved debug screenshot to logs_updater/logsnewstyle/debug_BBB_backup.png
+2026-12-12 07:31:27,779 [ERROR] [FATAL] Both primary and backup sources failed for BBB.
+2026-12-12 07:31:27,779 [INFO] --- Processing Enkibenki ---
+2026-12-12 07:31:27,779 [INFO] [PRIMARY] Loading https://tv.mar.tv/enkibenkitv for Enkibenki...
+2026-12-12 07:31:28,087 [WARNING] [PRIMARY] Enkibenki: Player not visible on page.
+2026-12-12 07:31:43,018 [ERROR] [PRIMARY] Enkibenki: Timeout error. Stream failed to initialize.
+2026-12-12 07:31:43,046 [INFO] [PRIMARY] Enkibenki: Saved debug screenshot to logs_updater/logsnewstyle/debug_Enkibenki_primary.png
+2026-12-12 07:31:43,046 [INFO] [FALLBACK] Primary failed. Attempting backup for Enkibenki...
+2026-12-12 07:31:43,046 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/enkibenkitv for Enkibenki...
+2026-12-12 07:31:43,361 [WARNING] [BACKUP] Enkibenki: Player not visible on page.
+2026-12-12 07:31:58,357 [ERROR] [BACKUP] Enkibenki: Timeout error. Stream failed to initialize.
+2026-12-12 07:31:58,383 [INFO] [BACKUP] Enkibenki: Saved debug screenshot to logs_updater/logsnewstyle/debug_Enkibenki_backup.png
+2026-12-12 07:31:58,383 [ERROR] [FATAL] Both primary and backup sources failed for Enkibenki.
+2026-12-12 07:31:58,383 [INFO] --- Processing KvemoKartli TV ---
+2026-12-12 07:31:58,383 [INFO] [PRIMARY] Loading https://tv.mar.tv/kvemokartlitv for KvemoKartli TV...
+2026-12-12 07:31:58,653 [WARNING] [PRIMARY] KvemoKartli TV: Player not visible on page.
+2026-12-12 07:32:13,601 [ERROR] [PRIMARY] KvemoKartli TV: Timeout error. Stream failed to initialize.
+2026-12-12 07:32:13,627 [INFO] [PRIMARY] KvemoKartli TV: Saved debug screenshot to logs_updater/logsnewstyle/debug_KvemoKartli_TV_primary.png
+2026-12-12 07:32:13,628 [INFO] [FALLBACK] Primary failed. Attempting backup for KvemoKartli TV...
+2026-12-12 07:32:13,628 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/kvemokartlitv for KvemoKartli TV...
+2026-12-12 07:32:13,948 [WARNING] [BACKUP] KvemoKartli TV: Player not visible on page.
+2026-12-12 07:32:28,933 [ERROR] [BACKUP] KvemoKartli TV: Timeout error. Stream failed to initialize.
+2026-12-12 07:32:28,959 [INFO] [BACKUP] KvemoKartli TV: Saved debug screenshot to logs_updater/logsnewstyle/debug_KvemoKartli_TV_backup.png
+2026-12-12 07:32:28,959 [ERROR] [FATAL] Both primary and backup sources failed for KvemoKartli TV.
+2026-12-12 07:32:28,960 [INFO] --- Processing MaraoTV ---
+2026-12-12 07:32:28,960 [INFO] [PRIMARY] Loading https://tv.mar.tv/maraotv for MaraoTV...
+2026-12-12 07:32:29,251 [WARNING] [PRIMARY] MaraoTV: Player not visible on page.
+2026-12-12 07:32:44,184 [ERROR] [PRIMARY] MaraoTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:32:44,211 [INFO] [PRIMARY] MaraoTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_MaraoTV_primary.png
+2026-12-12 07:32:44,211 [INFO] [FALLBACK] Primary failed. Attempting backup for MaraoTV...
+2026-12-12 07:32:44,211 [INFO] [BACKUP] Loading https://www.arxebi.live/ge/maraotv for MaraoTV...
+2026-12-12 07:32:44,528 [WARNING] [BACKUP] MaraoTV: Player not visible on page.
+2026-12-12 07:32:59,524 [ERROR] [BACKUP] MaraoTV: Timeout error. Stream failed to initialize.
+2026-12-12 07:32:59,550 [INFO] [BACKUP] MaraoTV: Saved debug screenshot to logs_updater/logsnewstyle/debug_MaraoTV_backup.png
+2026-12-12 07:32:59,550 [ERROR] [FATAL] Both primary and backup sources failed for MaraoTV.
+2026-12-12 07:32:59,586 [INFO] Writing 1 working channels to playlist.m3u...
+2026-12-12 07:32:59,586 [INFO] Playlist update complete.
